@@ -179,23 +179,6 @@ Estoy constantemente explorando nuevas herramientas y técnicas de IA para segui
 ![GitLab](https://img.shields.io/badge/GitLab-FCA121?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 
----
-
-## 📊 Estadísticas de GitHub
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=wuiziodev&show_icons=true&locale=es&theme=tokyonight&hide_border=true" alt="wuiziodev" />
-</p>
-
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=wuiziodev&show_icons=true&locale=es&layout=compact&theme=tokyonight&hide_border=true" alt="wuiziodev" />
-</p>
-
-<p align="center">
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=wuiziodev&theme=tokyonight&hide_border=true" alt="wuiziodev" />
-</p>
-
----
 
 ## 🏆 Certificaciones
 
@@ -255,12 +238,5 @@ Estoy constantemente explorando nuevas herramientas y técnicas de IA para segui
   </a>
 </p>
 
----
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=wuiziodev&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4" alt="wuiziodev" />
-</p>
-
----
 
 <p align="center">⭐️ Hecho con pasión y dedicación ⭐️</p>
